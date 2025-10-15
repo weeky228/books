@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>дата</title>
+	</head>
+	<body background="images/bg1.jpg" >
+		<div>
+			<p><a href="index.html">Самые продаваемые книги</a></p>
+			<p>
+				<a href="data.html"
+					><big>Список самых продаваемых книг</big></a
+				>
+			</p>
+		</div>
+		<hr>
+		<div>
+			<details>
+				<summary>График</summary>
+				<p><b>Значение по оси OX:</b></p>
+				<form>
+					<label> <input type="radio" id="year" name="quest_1" value="1_1">Год выпуска </label><br>
+   				<label> <input type="radio" id="author" name="quest_1" value="1_2">Автор </label><br>
+   				<label> <input type="radio" id="rating" name="quest_1" value="1_3">Возрастной рейтинг </label>
+				</form>
+				<p><b>Значение по оси OY:</b></p>
+				<form>
+					<label> <input type="checkbox" id="max_price" name="quest_2" value="2_1">Максимальная цена </label><br>
+   				<label> <input type="checkbox" id="min_price" name="quest_2" value="2_2">Минимальная цена </label><br>
+   				<label> <input type="checkbox" id="performance_average" name="quest_2" value="2_3">Средняя оценка </label>
+				</form>
+				<p><input type="button" id="build" value="Построить"></p>
+				<p>График...</p>
+			</details>
+
+			<details>
+				<summary>Фильтр</summary>
+				<form>
+					<p>Год выпуска: <input type="text" name="year" id="year1"></p>
+					<p>Автор: <input type="text" name="author" id="author1"></p>
+					<p>Возрастной рейтинг: <input type="text" name="rating" id="rating1"></p>
+					<p>Средняя оценка: от <input type="text" name="avg" id="avg_min"> до <input type="text" name="avg" id="avg_max"></p>
+				</form>
+				<p><input type="button" id="find" value="Найти"></p>
+			</details>
+
+			<details>
+				<summary>Сортировка</summary>
+				<p>
+				<label for="task_1">
+          Первый уровень:
+          <select id="task_1">
+            <option value="0">Нет</option>
+            <option value="1">Автор</option>
+            <option value="2">Год</option>
+            <option value="3">Возрастное ограничение</option>
+			<option value="4">Средняя оценка</option>
+            <option value="5">Жанр</option>
+						
+          </select>
+        </label>
+				<label> 
+					По убыванию?
+					<input type="checkbox" id="yes_or_no_1" name="quest_2" value="2_1"></label>
+				</p>
+				<p>
+				<label for="task_2">
+          Второй уровень:
+          <select id="task_2">
+            <option value="0">Нет</option>
+            <option value="1">Автор</option>
+            <option value="2">Год</option>
+            <option value="3">Возрастное ограничение</option>
+			<option value="4">Средняя оценка</option>
+            <option value="5">Жанр</option>
+          </select>
+        </label>
+				<label> 
+					По убыванию?
+					<input type="checkbox" id="yes_or_no_2" name="quest_2" value="2_1"></label>
+				</p>
+				<p>
+				<label for="task_3">
+          Третий уровень:
+          <select id="task_3">
+						<option value="0">Нет</option>
+            <option value="1">Автор</option>
+            <option value="2">Год</option>
+            <option value="3">Возрастное ограничение</option>
+			<option value="4">Средняя оценка</option>
+            <option value="5">Жанр</option>
+          </select>
+        </label>
+				<label> 
+					По убыванию?
+					<input type="checkbox" id="yes_or_no_3" name="quest_2" value="2_1"></label>
+				</p>
+				<p><input type="button" id="sort" value="Сортировать"></p>
+			</details>
+		</div>
+
+		<div>
+    <table border="1" align="middle">
+        <thead>
+            <tr>
+                <th scope="col">Автор</th>
+                <th scope="col">Название</th>
+                <th scope="col">Год выпуска</th>
+                <th scope="col">Жанр</th>
+                <th scope="col">Возрастное ограничение</th>
+                <th scope="col">Средняя оценка</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Джоан Роулинг</td>
+                <td>Гарри Поттер и философский камень</td>
+                <td>1997</td>
+                <td>Фэнтези</td>
+                <td>12+</td>
+                <td>4.7</td>
+            </tr>
+            <tr>
+                <td>Джордж Оруэлл</td>
+                <td>1984</td>
+                <td>1949</td>
+                <td>Антиутопия</td>
+                <td>16+</td>
+                <td>4.6</td>
+            </tr>
+            <tr>
+                <td>Джейн Остин</td>
+                <td>Гордость и предубеждение</td>
+                <td>1813</td>
+                <td>Роман</td>
+                <td>12+</td>
+                <td>4.5</td>
+            </tr>
+            <tr>
+                <td>Дэн Браун</td>
+                <td>Код да Винчи</td>
+                <td>2003</td>
+                <td>Детектив</td>
+                <td>16+</td>
+                <td>4.3</td>
+            </tr>
+            <tr>
+                <td>Стивен Кинг</td>
+                <td>Оно</td>
+                <td>1986</td>
+                <td>Ужасы</td>
+                <td>18+</td>
+                <td>4.4</td>
+            </tr>
+            <tr>
+                <td>Джон Толкин</td>
+                <td>Властелин колец: Братство кольца</td>
+                <td>1954</td>
+                <td>Фэнтези</td>
+                <td>12+</td>
+                <td>4.8</td>
+            </tr>
+            <tr>
+                <td>Харпер Ли</td>
+                <td>Убить пересмешника</td>
+                <td>1960</td>
+                <td>Роман</td>
+                <td>16+</td>
+                <td>4.7</td>
+            </tr>
+            <tr>
+                <td>Эрих Мария Ремарк</td>
+                <td>Три товарища</td>
+                <td>1936</td>
+                <td>Роман</td>
+                <td>16+</td>
+                <td>4.6</td>
+            </tr>
+            <tr>
+                <td>Михаил Булгаков</td>
+                <td>Мастер и Маргарита</td>
+                <td>1966</td>
+                <td>Фэнтези</td>
+                <td>16+</td>
+                <td>4.8</td>
+            </tr>
+            <tr>
+                <td>Фёдор Достоевский</td>
+                <td>Преступление и наказание</td>
+                <td>1866</td>
+                <td>Классика</td>
+                <td>16+</td>
+                <td>4.5</td>
+            </tr>
+            <tr>
+                <td>Лев Толстой</td>
+                <td>Война и мир</td>
+                <td>1869</td>
+                <td>Классика</td>
+                <td>12+</td>
+                <td>4.6</td>
+            </tr>
+            <tr>
+                <td>Агата Кристи</td>
+                <td>Убийство в Восточном экспрессе</td>
+                <td>1934</td>
+                <td>Детектив</td>
+                <td>12+</td>
+                <td>4.4</td>
+            </tr>
+            <tr>
+                <td>Пауло Коэльо</td>
+                <td>Алхимик</td>
+                <td>1988</td>
+                <td>Философия</td>
+                <td>12+</td>
+                <td>4.3</td>
+            </tr>
+            <tr>
+                <td>Маргарет Митчелл</td>
+                <td>Унесённые ветром</td>
+                <td>1936</td>
+                <td>Роман</td>
+                <td>16+</td>
+                <td>4.5</td>
+            </tr>
+            <tr>
+                <td>Рэй Брэдбери</td>
+                <td>451 градус по Фаренгейту</td>
+                <td>1953</td>
+                <td>Антиутопия</td>
+                <td>16+</td>
+                <td>4.5</td>
+            </tr>
+            <tr>
+                <td>Джек Лондон</td>
+                <td>Белый клык</td>
+                <td>1906</td>
+                <td>Приключения</td>
+                <td>12+</td>
+                <td>4.4</td>
+            </tr>
+            <tr>
+                <td>Артур Конан Дойл</td>
+                <td>Приключения Шерлока Холмса</td>
+                <td>1892</td>
+                <td>Детектив</td>
+                <td>12+</td>
+                <td>4.6</td>
+            </tr>
+            <tr>
+                <td>Антуан де Сент-Экзюпери</td>
+                <td>Маленький принц</td>
+                <td>1943</td>
+                <td>Философия</td>
+                <td>6+</td>
+                <td>4.7</td>
+            </tr>
+            <tr>
+                <td>Джером Сэлинджер</td>
+                <td>Над пропастью во ржи</td>
+                <td>1951</td>
+                <td>Роман</td>
+                <td>16+</td>
+                <td>4.3</td>
+            </tr>
+            <tr>
+                <td>Олдос Хаксли</td>
+                <td>О дивный новый мир</td>
+                <td>1932</td>
+                <td>Антиутопия</td>
+                <td>16+</td>
+                <td>4.4</td>
+            </tr>
+            <tr>
+                <td>Габриэль Гарсиа Маркес</td>
+                <td>Сто лет одиночества</td>
+                <td>1967</td>
+                <td>Магический реализм</td>
+                <td>16+</td>
+                <td>4.5</td>
+            </tr>
+            <tr>
+                <td>Джон Грин</td>
+                <td>Виноваты звёзды</td>
+                <td>2012</td>
+                <td>Роман</td>
+                <td>16+</td>
+                <td>4.4</td>
+            </tr>
+            <tr>
+                <td>Сьюзен Коллинз</td>
+                <td>Голодные игры</td>
+                <td>2008</td>
+                <td>Антиутопия</td>
+                <td>16+</td>
+                <td>4.3</td>
+            </tr>
+            <tr>
+                <td>Джеймс Джойс</td>
+                <td>Улисс</td>
+                <td>1922</td>
+                <td>Модернизм</td>
+                <td>18+</td>
+                <td>4.2</td>
+            </tr>
+            <tr>
+                <td>Владимир Набоков</td>
+                <td>Лолита</td>
+                <td>1955</td>
+                <td>Роман</td>
+                <td>18+</td>
+                <td>4.1</td>
+            </tr>
+            <tr>
+                <td>Джоди Пиколт</td>
+                <td>Ангел для сестры</td>
+                <td>2004</td>
+                <td>Драма</td>
+                <td>16+</td>
+                <td>4.3</td>
+            </tr>
+            <tr>
+                <td>Стивен Майер</td>
+                <td>Сумерки</td>
+                <td>2005</td>
+                <td>Фэнтези</td>
+                <td>16+</td>
+                <td>4.2</td>
+            </tr>
+            <tr>
+                <td>Эрих Мария Ремарк</td>
+                <td>На западном фронте без перемен</td>
+                <td>1929</td>
+                <td>Военная проза</td>
+                <td>16+</td>
+                <td>4.6</td>
+            </tr>
+            <tr>
+                <td>Джеймс Боуэн</td>
+                <td>Уличный кот по имени Боб</td>
+                <td>2012</td>
+                <td>Биография</td>
+                <td>12+</td>
+                <td>4.4</td>
+            </tr>
+            <tr>
+                <td>Колин Маккалоу</td>
+                <td>Поющие в терновнике</td>
+                <td>1977</td>
+                <td>Роман</td>
+                <td>16+</td>
+                <td>4.5</td>
+            </tr>
+            <tr>
+                <td>Айн Рэнд</td>
+                <td>Атлант расправил плечи</td>
+                <td>1957</td>
+                <td>Философия</td>
+                <td>16+</td>
+                <td>4.3</td>
+            </tr>
+            <tr>
+                <td>Кен Кизи</td>
+                <td>Над кукушкиным гнездом</td>
+                <td>1962</td>
+                <td>Психология</td>
+                <td>18+</td>
+                <td>4.5</td>
+            </tr>
+            <tr>
+                <td>Карлос Кастанеда</td>
+                <td>Учение дона Хуана</td>
+                <td>1968</td>
+                <td>Философия</td>
+                <td>16+</td>
+                <td>4.2</td>
+            </tr>
+            <tr>
+                <td>Ирвин Ялом</td>
+                <td>Когда Ницше плакал</td>
+                <td>1992</td>
+                <td>Психология</td>
+                <td>16+</td>
+                <td>4.4</td>
+            </tr>
+            <tr>
+                <td>Донна Тартт</td>
+                <td>Щегол</td>
+                <td>2013</td>
+                <td>Роман</td>
+                <td>16+</td>
+                <td>4.3</td>
+            </tr>
+            <tr>
+                <td>Энди Вейер</td>
+                <td>Марсианин</td>
+                <td>2011</td>
+                <td>Научная фантастика</td>
+                <td>16+</td>
+                <td>4.5</td>
+            </tr>
+            <tr>
+                <td>Джон Стейнбек</td>
+                <td>Гроздья гнева</td>
+                <td>1939</td>
+                <td>Классика</td>
+                <td>16+</td>
+                <td>4.5</td>
+            </tr>
+            <tr>
+                <td>Эмили Бронте</td>
+                <td>Грозовой перевал</td>
+                <td>1847</td>
+                <td>Роман</td>
+                <td>16+</td>
+                <td>4.4</td>
+            </tr>
+            <tr>
+                <td>Виктор Гюго</td>
+                <td>Отверженные</td>
+                <td>1862</td>
+                <td>Классика</td>
+                <td>12+</td>
+                <td>4.6</td>
+            </tr>
+            <tr>
+                <td>Александр Дюма</td>
+                <td>Граф Монте-Кристо</td>
+                <td>1844</td>
+                <td>Приключения</td>
+                <td>12+</td>
+                <td>4.7</td>
+            </tr>
+            <tr>
+                <td>Джордж Мартин</td>
+                <td>Игра престолов</td>
+                <td>1996</td>
+                <td>Фэнтези</td>
+                <td>18+</td>
+                <td>4.5</td>
+            </tr>
+            <tr>
+                <td>Фрэнсис Скотт Фицджеральд</td>
+                <td>Великий Гэтсби</td>
+                <td>1925</td>
+                <td>Классика</td>
+                <td>16+</td>
+                <td>4.5</td>
+            </tr>
+            <tr>
+                <td>Джейн Остин</td>
+                <td>Эмма</td>
+                <td>1815</td>
+                <td>Роман</td>
+                <td>12+</td>
+                <td>4.3</td>
+            </tr>
+            <tr>
+                <td>Чак Паланик</td>
+                <td>Бойцовский клуб</td>
+                <td>1996</td>
+                <td>Психология</td>
+                <td>18+</td>
+                <td>4.4</td>
+            </tr>
+            <tr>
+                <td>Дэниел Киз</td>
+                <td>Цветы для Элджернона</td>
+                <td>1966</td>
+                <td>Научная фантастика</td>
+                <td>16+</td>
+                <td>4.6</td>
+            </tr>
+            <tr>
+                <td>Курт Воннегут</td>
+                <td>Бойня номер пять</td>
+                <td>1969</td>
+                <td>Антиутопия</td>
+                <td>16+</td>
+                <td>4.4</td>
+            </tr>
+            <tr>
+                <td>Умберто Эко</td>
+                <td>Имя розы</td>
+                <td>1980</td>
+                <td>Детектив</td>
+                <td>16+</td>
+                <td>4.3</td>
+            </tr>
+            <tr>
+                <td>Иэн Макьюэн</td>
+                <td>Искупление</td>
+                <td>2001</td>
+                <td>Роман</td>
+                <td>16+</td>
+                <td>4.3</td>
+            </tr>
+            <tr>
+                <td>Харуки Мураками</td>
+                <td>Норвежский лес</td>
+                <td>1987</td>
+                <td>Роман</td>
+                <td>18+</td>
+                <td>4.4</td>
+            </tr>
+            <tr>
+                <td>Грегори Дэвид Робертс</td>
+                <td>Шантарам</td>
+                <td>2003</td>
+                <td>Приключения</td>
+                <td>18+</td>
+                <td>4.5</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+	</body>
+</html>
